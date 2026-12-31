@@ -1,0 +1,27 @@
+https://react.dev/learn/installation
+
+https://nextjs.org/docs/app/getting-started/installation
+
+https://tailwindcss.com/docs/installation
+
+https://ui.shadcn.com/docs/installation
+
+https://authjs.dev/getting-started/installation
+
+https://www.sanity.io/docs/overview-introduction
+
+https://www.youtube.com/watch?v=Zq5fmkH0T78
+https://youtu.be/Zq5fmkH0T78?si=diGRgbf9E-Hmnjcn&t=12898
+
+npx shadcn@latest add input textarea toast
+
+https://zod.dev/
+
+https://sentry.io/welcome/
+
+slugify
+
+shadcn
+
+#000b17
+#1552c8
